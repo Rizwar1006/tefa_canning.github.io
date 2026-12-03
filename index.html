@@ -8,18 +8,18 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-<header class="hero" id="hero">
+<!--oposeh tembelek-->
+<header class="hero" id="hero" role="banner" tabindex="-1">
   <div class="polije">
     <img class="logo" src="img/logo-polije.png" alt="Logo Polije">
-    </i>POLITEKNIK NEGERI JEMBER
+    POLITEKNIK NEGERI JEMBER
   </div>
   <div class="hb">
     <div class="lb">Profil Perusahaan</div>
     <h1>TEFA CANNING POLIJE</h1>
     <div class="hr">
       <p>Teaching Factory (Tefa) adalah konsep pengajaran berbasis standar industri dalam lingkungan nyata. Di Politeknik Negeri Jember (Polije), terdapat Tefa Canning yang memproduksi pangan kaleng, salah satunya ikan sarden.</p>
-      <a class="btn" href="index.html#hero" id="masuk">Masuk ↗</a>
+      <a class="scroll-cue" href="#apa-itu">Gulir ke bawah untuk mengenal TEFA Canning ↓</a>
     </div>
   </div>
   <div class="hf"><span>Politeknik Negeri Jember · Sejak 2018</span><span>Pembelajaran · Produksi · Penelitian · Kemitraan</span></div>
@@ -38,7 +38,7 @@
       <li><a data-v="eduwisata" href="eduwisata.html">Edu-wisata</a></li>
       <li><a data-v="kemitraan" href="kemitraan.html">Kemitraan</a></li>
     </ul>
-    <a class="btn d" href="formulir-permintaan.html?topik=edu-wisata">Rencanakan kunjungan ↗</a>
+    <a class="btn d" href="formulir-permintaan.html?topik=edu-wisata">Ajukan kunjungan ↗</a>
     </div>
   </div>
 </nav>
@@ -46,9 +46,42 @@
 <main>
 <!-- ============ HOME ============ -->
 <section class="view" id="home">
+
+  <div class="w sec" id="apa-itu">
+    <div class="lb">Apa itu TEFA Canning?</div>
+    <h2 style="margin-bottom:16px">Unit pembelajaran sekaligus produksi pangan kaleng.</h2>
+    <p style="max-width:720px;color:var(--g)">TEFA Canning (Teaching Factory Canning) adalah unit pengolahan ikan kaleng milik Politeknik Negeri Jember. Mahasiswa belajar langsung di lingkungan produksi berstandar industri, dari bahan baku hingga produk sarden kaleng. Anda juga dapat berkunjung untuk belajar atau menjalin kerja sama dengan kami.</p>
+    <div class="g3" style="margin-top:28px">
+      <article class="card"><h3>Ingin berkunjung?</h3><p>Pelajar, mahasiswa, dan umum dapat mengajukan kunjungan belajar.</p><a class="card-link" href="eduwisata.html">Lihat info edu-wisata →</a></article>
+      <article class="card"><h3>Ingin bermitra?</h3><p>Diskusikan kebutuhan produk, bahan baku, atau pelatihan bersama kami.</p><a class="card-link" href="kemitraan.html">Lihat info kemitraan →</a></article>
+      <article class="card"><h3>Ingin mengenal tim?</h3><p>Kenali tim pengelola di balik pembelajaran dan produksi.</p><a class="card-link" href="organisasi.html">Lihat tim pengelola →</a></article>
+    </div>
+  </div>
   <div class="w sec">
     <h2 style="margin-bottom:36px">Mengenal hasilnya.<br>Memahami prosesnya.</h2>
-    <div class="g2" id="cards"></div>
+    <div class="lb" style="margin-top:36px"><span>Produk kami</span></div>
+    <div class="g3"><article class="card pc"><img src="img/sarden-saus-tomat.jpeg" alt="Sarden SIP Saus Tomat"><h3>Sarden SIP Saus Tomat</h3><p>Sarden dengan saus tomat yang diolah higienis dan dikemas dalam kaleng oleh Teaching Factory.</p></article><article class="card pc"><img src="img/sarden-sip-larutan-garam.jpeg" alt="Sarden SIP Larutan Garam"><h3>Sarden SIP Larutan Garam</h3><p>Sarden dalam larutan garam, diproduksi UPT Pengolahan dan Pengemasan Politeknik Negeri Jember.</p></article><article class="card pc"><img src="img/sarden-saus-cabai.jpeg" alt="Sarden SIP Saus Cabai"><h3>Sarden SIP Saus Cabai</h3><p>Sarden dengan saus cabai pedas yang menggugah selera.</p></article></div>
+    <div class="lb" style="margin-top:12px"><span>Mesin &amp; peralatan produksi</span></div>
+    <div class="g4 machine-grid"><article class="card pc"><img src="img/mesin-seamer.jpeg" alt="Seamer"><h3>Seamer</h3><p>Menutup kaleng secara rapat agar produk tahan lama dan aman.</p></article><article class="card pc"><img src="img/proses-sterilisasi.jpeg" alt="Retort (Autoclave)"><h3>Retort (Autoclave)</h3><p>Mensterilkan kaleng pada suhu dan tekanan tinggi sebelum dipasarkan.</p></article><article class="card pc"><img src="img/pencuci-ikan.jpeg" alt="Mesin Pencuci Ikan"><h3>Mesin Pencuci Ikan</h3><p>Membersihkan ikan dari kotoran, lendir, dan darah menggunakan air mengalir dan sikat putar lembut.</p></article><article class="card pc"><img src="img/peniris-ikan.jpeg" alt="Mesin Peniris Ikan"><h3>Mesin Peniris Ikan</h3><p>Mengurangi kadar air berlebih setelah pencucian menggunakan sistem putaran atau rak berlubang.</p></article></div>
+
+    <div class="canning-process">
+      <div class="lb"><span>Alur produksi</span></div>
+      <ol class="canning-process-list">
+        <li><span class="process-index" aria-hidden="true">01</span><div class="process-copy"><h3>Persiapan Bahan Baku</h3><p>Ikan diambil dari cold storage dalam kondisi beku dan dibawa ke ruang produksi untuk diproses.</p></div></li>
+        <li><span class="process-index" aria-hidden="true">02</span><div class="process-copy"><h3>Thawing</h3><p>Ikan beku dicairkan secara bertahap hingga siap untuk memasuki proses pengolahan.</p></div></li>
+        <li><span class="process-index" aria-hidden="true">03</span><div class="process-copy"><h3>Trimming</h3><p>Ikan dibersihkan dengan membuang bagian kepala, ekor, dan isi perut.</p></div></li>
+        <li><span class="process-index" aria-hidden="true">04</span><div class="process-copy"><h3>Pencucian &amp; Penirisan</h3><p>Ikan dicuci untuk menghilangkan sisa darah, kotoran, dan sisik, kemudian ditiriskan sebelum proses pengisian.</p></div></li>
+        <li><span class="process-index" aria-hidden="true">05</span><div class="process-copy"><h3>Filling</h3><p>Potongan ikan yang telah dibersihkan dimasukkan ke dalam kaleng sesuai kebutuhan produksi.</p></div></li>
+        <li><span class="process-index" aria-hidden="true">06</span><div class="process-copy"><h3>Exhausting</h3><p>Kaleng diproses menggunakan exhaust box untuk mengurangi udara di dalam kaleng dan membantu proses pengendalian mikroorganisme.</p></div></li>
+        <li><span class="process-index" aria-hidden="true">07</span><div class="process-copy"><h3>Pengisian Saus</h3><p>Saus ditambahkan ke dalam kaleng setelah proses exhausting.</p></div></li>
+        <li><span class="process-index" aria-hidden="true">08</span><div class="process-copy"><h3>Seaming</h3><p>Kaleng ditutup menggunakan mesin seamer. Pada proses ini, posisi tutup harus diperhatikan dengan teliti untuk mencegah kebocoran atau cacat pada kaleng.</p></div></li>
+        <li><span class="process-index" aria-hidden="true">09</span><div class="process-copy"><h3>Pencucian Kaleng</h3><p>Kaleng yang telah ditutup dicuci untuk membersihkan sisa saus atau bahan lain yang menempel pada bagian luar kaleng.</p></div></li>
+        <li><span class="process-index" aria-hidden="true">10</span><div class="process-copy"><h3>Penyusunan dalam Basket</h3><p>Kaleng yang telah bersih disusun ke dalam basket sebelum masuk ke tahap pemasakan akhir. Satu basket dapat menampung hingga sekitar 750 kaleng.</p></div></li>
+        <li><span class="process-index" aria-hidden="true">11</span><div class="process-copy"><h3>Retort</h3><p>Basket dimasukkan ke dalam mesin retort untuk proses pemasakan akhir dan sterilisasi menggunakan suhu serta tekanan tinggi.</p></div></li>
+        <li><span class="process-index" aria-hidden="true">12</span><div class="process-copy"><h3>Produk Jadi</h3><p>Setelah seluruh tahapan selesai, produk kaleng siap memasuki tahap penanganan selanjutnya sesuai kebutuhan produksi.</p></div></li>
+      </ol>
+    </div>
+
   </div>
 
   <div class="dk"><div class="w sec g2">
@@ -70,9 +103,10 @@
 
   <div class="w mp" style="padding-bottom:56px">
     <div class="g2" style="align-items:end"><div><div class="lb">Lokasi Kami</div><h2>Temukan kami di Politeknik Negeri Jember.</h2></div>
-    <ul style="font-size:14px;color:var(--g)"><li>◉ Politeknik Negeri Jember, Jl. Mastrip, Jember</li><li>◉ Unit Pengolahan Ikan, kawasan TEFA Polije</li></ul></div>
+    <p style="font-size:14px;color:var(--g)">◉ Unit Pengolahan Ikan TEFA Canning, Politeknik Negeri Jember, Jl. Mastrip, Jember</p></div>
     <iframe
       src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d508.10623049738757!2d113.72643841205621!3d-8.15563138317925!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd695f2c7074ec7%3A0x40c147ea5d0ce7c8!2sUnit%20Pengalengan%20Ikan%20Politeknik%20Negeri%20Jember!5e1!3m2!1sen!2sid!4v1795435590840!5m2!1sen!2sid"
+      alt="Lokasi TEFA Canning Polije"
       width="100%"
       height="450"
       style="border:0"
@@ -89,237 +123,13 @@
     <div style="text-align:right"><a class="btn" href="eduwisata.html">Lihat edu-wisata ↗</a></div>
   </div></div>
 </section>
-
-<!-- ============ ORGANISASI ============ -->
-<section class="view" id="organisasi" hidden>
-  <div class="w sec">
-    <div class="g2" style="align-items:end;margin-bottom:40px"><div><div class="lb">Tim Pengelola</div><h2>Orang di balik setiap proses.</h2></div>
-    <p style="color:var(--g)">Setiap peran saling bersinergi dalam pembelajaran, produksi, serta pengembangan produk Tefa Canning Polije.</p></div>
-    <div class="org">
-      <div class="card"><div class="ph"><img src="img/tim-ketua.jpg" alt="M. Manfianto, S.TP., M.P." onerror="this.remove()"></div><span class="tg">KETUA</span><h3 style="margin-top:8px;font-size:18px">M. Manfianto, S.TP., M.P.</h3></div>
-      <div class="ln"></div>
-      <div class="g4" style="text-align:left">
-        <div class="card"><div class="ph"><img src="img/tim-produksi.jpg" alt="M. Fahmi Kurniata, S.TP., M." onerror="this.remove()"></div><span class="tg">PRODUKSI</span><h3 style="margin-top:8px;font-size:17px">M. Fahmi Kurniata, S.TP., M.</h3></div>
-        <div class="card"><div class="ph"><img src="img/tim-mutu.jpg" alt="Syamil" onerror="this.remove()"></div><span class="tg">MUTU</span><h3 style="margin-top:8px;font-size:17px">Syamil</h3></div>
-        <div class="card"><div class="ph"><img src="img/tim-teknisi.jpg" alt="Gunawan" onerror="this.remove()"></div><span class="tg">TEKNISI</span><h3 style="margin-top:8px;font-size:17px">Gunawan</h3></div>
-        <div class="card"><div class="ph"><img src="img/tim-admin.jpg" alt="Afin Hariyanabu" onerror="this.remove()"></div><span class="tg">ADMINISTRASI</span><h3 style="margin-top:8px;font-size:17px">Afin Hariyanabu</h3></div>
-      </div>
-    </div>
-    <div class="nt">ⓘ Data foto dan nama dapat disesuaikan dengan struktur resmi unit.</div>
-  </div>
-  <div class="bl"><div class="w sec g2">
-    <div><div class="lb">Keterhubungan</div><h2>Terhubung dalam setiap tahap.</h2></div>
-    <div>
-    <div class="rw"><b>→ Perencanaan</b><span>Perencanaan kebutuhan dan jadwal produksi bersama tim pengelola.</span></div>
-    <div class="rw"><b>→ Produksi</b><span>Pelaksanaan proses dari bahan baku hingga produk kaleng.</span></div>
-    <div class="rw"><b>→ Kolaborasi</b><span>Pembelajaran, penelitian, dan kerja sama dengan mitra.</span></div>
-    </div>
-  </div></div>
-</section>
-
-<!-- ============ EDU-WISATA ============ -->
-<section class="view" id="eduwisata" hidden>
-  <div class="w sec edu-hero">
-    <div>
-      <div class="lb">Home / Edu-wisata</div>
-      <h2>Kami menerima kunjungan belajar.</h2>
-      <p>Jelajahi proses pengolahan hasil perikanan bersama TEFA Canning Polije. Kenali perjalanan bahan baku hingga menjadi produk dalam kaleng melalui pengalaman belajar langsung di lingkungan produksi nyata.</p>
-      <a class="btn d" href="eduwisata.html#kalender-eduwisata">Lihat jadwal kunjungan ↗</a>
-    </div>
-    <img src="img/kegiatan-praktik-pengolahan-dan-sterilisasi-produk.jpeg" alt="Kegiatan praktik pengolahan dan sterilisasi produk di TEFA Canning Polije">
-  </div>
-  <div class="w edu-facts">
-    <div><b>Untuk siapa</b><span>Pelajar, mahasiswa &amp; umum</span></div>
-    <div><b>Lokasi kegiatan</b><span>TEFA Canning Polije</span></div>
-    <div><b>Waktu kunjungan</b><span>Sesuai konfirmasi pengelola</span></div>
-  </div>
-  <div class="w sec">
-    <div class="lb">Syarat kunjungan · perlu konfirmasi</div><h2 style="margin-bottom:28px">Yang perlu Anda siapkan.</h2>
-    <div class="g4 visit-requirements">
-      <article class="card"><span class="sn">1</span><h3>Instansi atau kelompok</h3><p>Kategori pengunjung dan ketentuan rombongan perlu dikonfirmasi kepada pengelola.</p></article>
-      <article class="card"><span class="sn">2</span><h3>Konfirmasi jadwal</h3><p>Hubungi pengelola untuk membahas tanggal dan waktu kunjungan yang diinginkan.</p></article>
-      <article class="card"><span class="sn">3</span><h3>Pakaian dan atribut</h3><p>Ketentuan pakaian, atribut, dan kebersihan area produksi perlu dikonfirmasi sebelum berkunjung.</p></article>
-      <article class="card"><span class="sn">4</span><h3>Tujuan kunjungan jelas</h3><p>Tujuan kunjungan dan jumlah peserta dapat disampaikan saat menghubungi pengelola.</p></article>
-    </div>
-  </div>
-  <div class="dk">
-    <div class="w sec">
-      <div class="g2" style="align-items:end"><h2>Dari bahan baku sampai kaleng.</h2><p style="text-align:right;color:#e2e4e5">Alur edukasi kunjungan</p></div>
-      <div class="g4 visit-process">
-        <article><span>01</span><h3>Pengenalan TEFA</h3><p>Mengenal Teaching Factory dan penerapan pembelajaran industri di Politeknik Negeri Jember.</p></article>
-        <article><span>02</span><h3>Observasi proses</h3><p>Mengamati penyiapan bahan, pengolahan, dan pengalengan secara langsung di area produksi.</p></article>
-        <article><span>03</span><h3>Mengenal mutu</h3><p>Memahami standar kebersihan, pengujian, dan pemeriksaan kualitas produk kaleng.</p></article>
-        <article><span>04</span><h3>Diskusi bersama</h3><p>Tanya jawab dan refleksi bersama pendamping kunjungan mengenai proses yang diamati.</p></article>
-      </div>
-    </div>
-  </div>
-  <div class="bl" id="kalender-eduwisata">
-    <div class="w sec">
-      <div class="lb">Rencanakan kunjungan</div><h2 style="margin-bottom:8px">Pilih hari untuk mulai belajar.</h2>
-      <p class="calendar-intro">Kalender ini membantu memilih tanggal. Ketersediaan aktual dan jadwal akhir dikonfirmasi pengelola setelah pengajuan diterima.</p>
-      <div class="booking-layout">
-        <div class="calendar card" aria-label="Kalender jadwal edu wisata">
-          <div class="calendar-head"><button class="calendar-nav" id="calendar-prev" type="button" aria-label="Bulan sebelumnya">←</button><h3 id="calendar-title" aria-live="polite"></h3><button class="calendar-nav" id="calendar-next" type="button" aria-label="Bulan berikutnya">→</button></div>
-          <div class="calendar-grid calendar-weekdays" aria-hidden="true"><span>Min</span><span>Sen</span><span>Sel</span><span>Rab</span><span>Kam</span><span>Jum</span><span>Sab</span></div>
-          <div class="calendar-grid" id="calendar-days"></div>
-          <p class="calendar-note">Tanggal lampau tidak dapat dipilih. Tanggal pilihan masih menunggu konfirmasi pengelola.</p>
-        </div>
-        <aside class="sd visit-summary">
-          <small>RENCANA KUNJUNGAN ANDA</small><h3 id="selected-date-label">Pilih tanggal yang diinginkan</h3>
-          <p id="selected-date-status">Tanggal pilihan akan ditampilkan di sini.</p>
-          <ul><li>Durasi: dikonfirmasi pengelola</li><li>Peserta: sesuai kapasitas area</li><li>Pendamping: staf TEFA Canning Polije</li></ul>
-          <p>Siapkan nama instansi, jumlah peserta, dan tujuan kunjungan.</p>
-          <a class="btn" id="edu-form-link" href="formulir-permintaan.html?topik=edu-wisata">Ajukan reservasi ↗</a>
-          <p class="calendar-note">Pengajuan belum menjadi konfirmasi. Jadwal menunggu persetujuan pengelola.</p>
-        </aside>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ KEMITRAAN ============ -->
-<section class="view" id="kemitraan" hidden>
-  <div class="w sec partnership-hero">
-    <div>
-      <div class="lb">Home / Kemitraan</div>
-      <h2>Kolaborasi hari ini. Nilai tambah untuk esok.</h2>
-      <p>TEFA Canning Polije membuka ruang kerja sama untuk menghubungkan pendidikan, pengolahan perikanan, dan kebutuhan mitra. Mari temukan bentuk kolaborasi yang dapat tumbuh bersama.</p>
-      <a class="btn d" href="formulir-permintaan.html?topik=kemitraan-produk">Diskusikan kemitraan ↗</a>
-    </div>
-    <div class="bl card fl"><small class="lb">ALUR KOLABORASI</small><div>Kebutuhan mitra<small>Bahan baku · produk · pengembangan</small></div>↓<div class="dkb">TEFA Canning Polije<small>Pembelajaran · proses · pendampingan</small></div>↓<p>Solusi yang dikembangkan bersama</p></div>
-  </div>
-  <div class="w g3 partnership-areas">
-    <article class="card"><h3>Pengolahan perikanan</h3><p>Diskusi potensi bahan baku dan kebutuhan pengolahan produk.</p></article>
-    <article class="card"><h3>Pengembangan produk</h3><p>Eksplorasi gagasan produk dan proses melalui pembelajaran terapan.</p></article>
-    <article class="card"><h3>Pendidikan &amp; pelatihan</h3><p>Kolaborasi pengenalan proses industri dan peningkatan keterampilan.</p></article>
-  </div>
-  <div class="bl"><div class="w sec">
-    <div class="lb">Syarat kemitraan</div><h2 style="margin-bottom:28px">Ketentuan bergabung.</h2>
-    <div class="g3 partnership-steps">
-      <article class="card"><span class="sn">1</span><h3>Profil instansi</h3><p>Rancangan informasi profil calon mitra. Dokumen pendukung dapat dibahas bersama pengelola.</p></article>
-      <article class="card"><span class="sn">2</span><h3>Kebutuhan kerja sama</h3><p>Gambaran kebutuhan dan tujuan kerja sama untuk bahan diskusi dengan pengelola.</p></article>
-      <article class="card"><span class="sn">3</span><h3>Konfirmasi &amp; kesepakatan</h3><p>Pembahasan kesepakatan, prosedur, dan dokumen resmi bersama pengelola.</p></article>
-    </div>
-    <div class="nt">ⓘ Ketentuan lengkap dan teknis akan disampaikan melalui diskusi awal bersama tim pengelola TEFA Canning Polije.</div>
-  </div></div>
-  <div class="w sec">
-    <div class="g2" style="align-items:end;margin-bottom:24px"><div><div class="lb">Jejaring kolaborasi</div><h2>Bertumbuh bersama mitra.</h2></div>
-    <p style="color:var(--g);font-size:14px">Jelajahi jejaring berdasarkan tahun dan urutkan nama mitra.</p></div>
-    <div class="partner-controls">
-      <div class="pl" aria-label="Filter tahun mitra"><span class="control-label">TAHUN</span><button class="on" type="button" data-year="Semua">Semua</button><button type="button" data-year="2022">2022</button><button type="button" data-year="2023">2023</button><button type="button" data-year="2024">2024</button></div>
-      <label class="sort-control">Urutkan nama
-        <select id="sort-mitra" aria-label="Urutkan nama mitra"><option value="asc">A–Z</option><option value="desc">Z–A</option></select>
-      </label>
-    </div>
-    <div class="g4" id="mitra" aria-live="polite"></div>
-    <p class="nt">Data mitra pada tampilan ini masih berupa contoh. Ganti dengan nama dan informasi mitra resmi Tefa Canning Polije.</p>
-  </div>
-  <div class="bl"><div class="w g2 partnership-cta">
-    <img src="img/kegiatan-kolaborasi-dan-praktik.jpeg" alt="Kegiatan kolaborasi dan praktik di TEFA Canning Polije">
-    <div><div class="lb">Mulai percakapan</div><h2>Ingin mengajukan kemitraan?</h2>
-    <p>Sampaikan profil instansi, kebutuhan, serta gambaran kerja sama. Tim pengelola akan menindaklanjuti permohonan Anda.</p>
-    <a class="btn" href="formulir-permintaan.html?topik=kemitraan-produk">Hubungi pengelola ↗</a></div>
-  </div></div>
-</section>
-
-<!-- ============ FORMULIR TERPADU ============ -->
-<section class="view" id="formulir-permintaan" hidden>
-  <div class="w sec form-page">
-    <div class="lb">Home / Formulir / Hubungi pengelola</div>
-    <h2>Mari mulai percakapan.</h2>
-    <p class="form-intro">Sampaikan pertanyaan atau rencana kerja sama Anda. Tim pengelola TEFA Canning Polije siap membantu koordinasi selanjutnya.</p>
-    <div class="g2 form-layout">
-      <form class="card request-form" id="request-form">
-        <h3>Ceritakan kebutuhan Anda.</h3>
-        <p class="form-hint">Tanda * menunjukkan informasi yang perlu diisi.</p>
-        <div class="f2">
-          <label>Nama lengkap *<input name="nama" autocomplete="name" required placeholder="Nama Anda"></label>
-          <label>Instansi / organisasi *<input name="instansi" autocomplete="organization" required placeholder="Nama instansi atau organisasi"></label>
-          <label>Email *<input name="email" type="email" autocomplete="email" required placeholder="nama@instansi.ac.id"></label>
-          <label>Nomor WhatsApp *<input name="telepon" type="tel" autocomplete="tel" required placeholder="08xx xxx xxxx"></label>
-        </div>
-        <label>Topik pembicaraan *
-          <select id="request-topic" name="topik" required>
-            <option value="">Pilih topik pembicaraan</option>
-            <option value="edu-wisata">Edu wisata</option>
-            <option value="kemitraan-produk">Kemitraan produk</option>
-            <option value="lainnya">Lainnya</option>
-          </select>
-        </label>
-        <div id="edu-fields" hidden>
-          <h3>Rencana kunjungan</h3>
-          <div class="f2">
-            <label>Tanggal kunjungan *<input id="visit-date" name="tanggal" type="date" data-topic-required required></label>
-            <label>Waktu yang diharapkan<input name="waktu" type="time" data-topic-required required></label>
-            <label>Jumlah peserta *<input name="peserta" type="number" min="1" data-topic-required required placeholder="Masukkan jumlah peserta"></label>
-            <label>Kategori pengunjung *<select name="kategori" data-topic-required required><option value="">Pelajar / mahasiswa / umum</option><option>Pelajar</option><option>Mahasiswa</option><option>Umum</option><option>Lainnya</option></select></label>
-          </div>
-          <label>Tujuan kunjungan *<textarea name="tujuan" data-topic-required required placeholder="Ceritakan tujuan dan hal yang ingin dipelajari."></textarea></label>
-          <label>Catatan tambahan<textarea name="catatan-kunjungan" placeholder="Kebutuhan pendampingan atau informasi lain untuk pengelola."></textarea></label>
-        </div>
-        <div id="partnership-fields" hidden>
-          <h3>Rencana kemitraan</h3>
-          <label>Kebutuhan / bidang kerja sama *<input name="produk" data-topic-required required placeholder="Contoh: pengembangan produk pangan kaleng"></label>
-          <label>Gambaran kerja sama *<textarea name="rencana-kerja-sama" data-topic-required required placeholder="Ceritakan kebutuhan, tujuan, dan bentuk kolaborasi yang diharapkan."></textarea></label>
-          <label>Informasi tambahan<textarea name="catatan-kemitraan" placeholder="Profil singkat atau hal lain yang perlu diketahui pengelola."></textarea></label>
-        </div>
-        <div id="other-fields" hidden>
-          <h3>Informasi lainnya</h3>
-          <label>Pesan *<textarea name="pesan-lainnya" data-topic-required required placeholder="Ceritakan kebutuhan, tujuan, atau pertanyaan Anda."></textarea></label>
-        </div>
-        <label class="ck"><input name="persetujuan" type="checkbox" required>Saya menyetujui data ini digunakan untuk keperluan komunikasi dan koordinasi dengan pengelola.</label>
-        <button class="btn" type="submit">Kirim pesan ↗</button>
-        <p class="form-hint">Pengajuan belum menjadi konfirmasi. Jadwal dan tindak lanjut menunggu konfirmasi pengelola.</p>
-      </form>
-      <aside class="sd form-contact">
-        <small>TEFA CANNING POLIJE</small><h3>Terhubung untuk tumbuh bersama.</h3>
-        <p>Politeknik Negeri Jember</p>
-        <p><b>Kontak resmi</b><br>[Nomor kontak resmi]<br>[Alamat email resmi]</p>
-        <p><b>Lokasi</b><br>Politeknik Negeri Jember<br>Jl. Mastrip, Jember</p>
-        <p><b>Jam layanan</b><br>Senin – Jumat, 08.00 – 16.00 WIB</p>
-        <p>Informasi kontak resmi mengikuti konfirmasi pengelola.</p>
-        <p>Ingin berkunjung bersama rombongan?</p>
-        <a href="eduwisata.html">Lihat halaman edu-wisata ↗</a>
-      </aside>
-    </div>
-  </div>
-</section>
-
-<!-- ============ KONTAK ============ -->
-<section class="view" id="kontak" hidden>
-  <div class="w sec" style="padding-bottom:28px"><div class="lb">Hubungi Kami</div><h2>Mari mulai percakapan.</h2>
-  <p style="margin-top:14px;color:var(--g);max-width:640px">Sampaikan pertanyaan atau permintaan kerja sama. Tim pengelola TEFA Canning Polije siap menindaklanjuti.</p></div>
-  <div class="w g2" style="grid-template-columns:1.7fr 1fr;padding-bottom:72px">
-    <div class="card"><h3>Ajukan edu wisata atau kemitraan.</h3><p style="margin:12px 0 20px;color:var(--g)">Gunakan formulir terpadu untuk mengirim rencana kunjungan, kemitraan produk, atau pertanyaan lainnya.</p><a class="btn" href="formulir-permintaan.html?topik=lainnya">Buka formulir ↗</a></div>
-    <aside class="sd"><small>TEFA CANNING POLIJE</small><h3>Terhubung untuk tumbuh bersama.</h3>
-      <p><small>PENGELOLA</small>Politeknik Negeri Jember</p>
-      <p><small>ALAMAT</small>Jl. Mastrip, Krajan Timur, Sumbersari, Jember, Jawa Timur</p>
-      <p><small>JAM LAYANAN</small>Senin – Jumat, 08.00 – 16.00 WIB</p>
-      <p><small>EMAIL</small>tefacanning@polije.ac.id</p>
-      <p><small>WHATSAPP</small>08xx-xxxx-xxxx</p>
-    </aside>
-  </div>
-</section>
 </main>
 
 <footer>
-  <div class="w g4">
-    <div><h4>TEFA Canning Polije</h4><p style="margin:8px 0 12px">Teaching Factory pengolahan pangan kaleng, Politeknik Negeri Jember.</p><small>Sejak 2018</small></div>
-    <div><h5>JELAJAH</h5><ul><li><a href="index.html#home">Home</a></li><li><a href="organisasi.html">Organisasi</a></li><li><a href="eduwisata.html">Edu-wisata</a></li><li><a href="kemitraan.html">Kemitraan</a></li></ul></div>
-    <div><h5>HUBUNGI KAMI</h5><ul><li><a href="formulir-permintaan.html?topik=lainnya">Formulir kontak</a></li><li><a href="kontak.html">Kontak</a></li><li>Alamat dan kontak mengikuti konfirmasi resmi</li></ul></div>
-    <div>
-      <h5>LOKASI</h5>
-      <iframe
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d508.10623049738757!2d113.72643841205621!3d-8.15563138317925!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd695f2c7074ec7%3A0x40c147ea5d0ce7c8!2sUnit%20Pengalengan%20Ikan%20Politeknik%20Negeri%20Jember!5e1!3m2!1sen!2sid!4v1795435590840!5m2!1sen!2sid"
-        width="100%"
-        height="120"
-        style="border:0"
-        allowfullscreen
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade"
-        title="Lokasi TEFA Canning Polije">
-      </iframe>
-    </div>
+  <div class="w g3 footer-main">
+    <div><h4>TEFA Canning Polije</h4><p>Teaching Factory Canning adalah unit produksi dan pembelajaran pangan kaleng milik Politeknik Negeri Jember.</p><small>Sejak 2018</small></div>
+    <div><h5>ALAMAT</h5><address>Politeknik Negeri Jember<br>Jl. Mastrip, Krajan Timur, Sumbersari, Jember, Jawa Timur</address></div>
+    <div><h5>JAM LAYANAN</h5><p>Senin – Jumat<br>08.00 – 16.00 WIB</p><p style="margin-top:12px"><a href="formulir-permintaan.html?topik=lainnya">Ada pertanyaan lain? →</a></p></div>
   </div>
   <div class="w cp"><span>© 2026 TEFA Canning Polije</span><span>Politeknik Negeri Jember</span></div>
 </footer>

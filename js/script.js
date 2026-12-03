@@ -1,12 +1,64 @@
 /* Navigasi antar halaman */
 const V=['home','organisasi','eduwisata','kemitraan','formulir-permintaan','kontak'];
 let selectedVisitDate='';
+const hero=document.getElementById('hero');
+const compactHome=new URLSearchParams(location.search).get('compact')==='1';
+if(compactHome) document.body.classList.add('compact-home');
+let heroHasCollapsed=compactHome;
+let heroResetPending=false;
+function updateHero(){
+  if(!hero) return;
+  if(heroResetPending){
+    if(window.scrollY<=80) heroResetPending=false;
+  }else if(window.scrollY>80){
+    heroHasCollapsed=true;
+  }
+  hero.classList.toggle('page-banner',heroHasCollapsed);
+}
+addEventListener('scroll',updateHero,{passive:true});
+updateHero();
+document.querySelectorAll('nav a[href="index.html"], nav a[href="index.html#hero"]').forEach(link=>{
+  link.addEventListener('click',()=>{
+    heroHasCollapsed=false;
+    heroResetPending=window.scrollY>80;
+    if(hero){
+      hero.classList.remove('page-banner');
+    }
+  });
+});
+
+const revealScope=document.querySelector('#home, #eduwisata, #kemitraan, #organisasi, formulir-permintaan');
+if(revealScope){
+  const revealItems=[
+    ...revealScope.querySelectorAll('h1,h2,h3,p,.lb,img'),
+    ...document.querySelectorAll('.hero h1,.hero .lb,.hero p,.hero .scroll-cue,.rw')
+  ];
+  const sectionDelays=new Map();
+  revealItems.forEach(item=>{
+    const section=item.closest('.hb, .sec, .edu-facts, .partnership-areas, .org')||revealScope;
+    const index=sectionDelays.get(section)||0;
+    sectionDelays.set(section,index+1);
+    item.classList.add('reveal-item');
+    item.style.setProperty('--reveal-delay',`${Math.min(index*0.2,0.5)}s`);
+  });
+  document.body.classList.add('motion-ready');
+  if('IntersectionObserver' in window){
+    const revealObserver=new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    },{threshold:0.12});
+    revealItems.forEach(item=>revealObserver.observe(item));
+  }else{
+    revealItems.forEach(item=>item.classList.add('is-visible'));
+  }
+}
+
 function go(){
   const page=V.includes(document.body.dataset.page)?document.body.dataset.page:'home';
-  const hero=document.getElementById('hero');
-  if(page==='home'&&!location.hash) document.body.classList.add('cv');
-  else document.body.classList.remove('cv');
-  if(hero) hero.classList.toggle('in',!document.body.classList.contains('cv'));
   document.querySelectorAll('[data-v]').forEach(a=>a.classList.toggle('on',a.dataset.v===page));
   if(location.hash==='#kalender-eduwisata'){
     const calendar=document.getElementById('kalender-eduwisata');
@@ -47,39 +99,18 @@ if(menuToggle&&siteNav){
     }
   });
 }
-const masukBtn = document.getElementById('masuk');
-if(masukBtn&&document.body.dataset.page==='home') {
-  masukBtn.onclick=e=>{e.preventDefault();document.body.classList.remove('cv');location.hash='#home';go()};
-}
-
-/* Kartu Produk & Mesin (slider) */
-const D={
-  Produk:[["Sarden SIP Saus Tomat","sarden-saus-tomat.jpeg","Sarden dengan saus tomat yang diolah higienis dan dikemas dalam kaleng oleh Teaching Factory."],
-          ["Sarden SIP Larutan Garam","sarden-sip-larutan-garam.jpeg","Sarden dalam larutan garam, diproduksi UPT Pengolahan dan Pengemasan Politeknik Negeri Jember."],
-          ["Sarden SIP Saus Cabai","sarden-saus-cabai.jpeg","Sarden lezat dengan paduan saus cabai pedas mantap yang menggugah selera."]],
-  Mesin:[ ["Seamer","mesin-seamer.jpeg","Menutup kaleng secara rapat agar produk tahan lama dan aman."],
-          ["Retort (Autoclave)","proses-sterilisasi.jpeg","Mensterilkan kaleng pada suhu dan tekanan tinggi sebelum dipasarkan."],
-          ["Mesin Pencuci Ikan","pencuci-ikan.jpeg","Membersihkan ikan dari kotoran, lendir, dan darah menggunakan air mengalir dan sikat putar lembut."],
-          ["Mesin Peniris Ikan","peniris-ikan.jpeg","Mengurangi kadar air berlebih setelah pencucian menggunakan sistem putaran atau rak berlubang."]]
-
-
-};
-Object.entries(D).forEach(([k,v])=>{
-  let i=-1;const c=document.createElement('article');c.className='card pc';
-  const cardsEl = document.getElementById('cards');
-  if(cardsEl) cardsEl.append(c);
-  const r=d=>{i=(i+d+v.length)%v.length;const[t,im,x]=v[i];
-    c.innerHTML=`<div class="lb"><span>${k}</span><span>0${i+1}/0${v.length}</span></div><img src="img/${im}" alt="${t}"><div class="tr"><h3>${t}</h3><span><button data-d="-1">←</button><button data-d="1">→</button></span></div><p>${x}</p>`};
-  c.onclick=e=>{if(e.target.dataset.d)r(+e.target.dataset.d)};r(1);
-});
 
 /* Jejaring mitra: filter tahun dan urutan nama */
-const M=[
+/* Isi M dengan data mitra resmi, format: ["Nama mitra","Bidang kerja sama",tahun].
+   Selama M kosong, bagian "Jejaring kolaborasi" otomatis disembunyikan. */
+const M=[  
   ["Nama Mitra A (contoh)","Bidang kerja sama (data contoh)",2022],
   ["Nama Mitra B (contoh)","Bidang kerja sama (data contoh)",2023],
   ["Nama Mitra C (contoh)","Bidang kerja sama (data contoh)",2023],
   ["Nama Mitra D (contoh)","Bidang kerja sama (data contoh)",2024]
 ];
+const mitraSection=document.getElementById('jejaring-mitra');
+if(mitraSection) mitraSection.hidden=!M.length;
 const mb=document.getElementById('mitra');
 const sortMitra=document.getElementById('sort-mitra');
 let mitraYear='Semua';
