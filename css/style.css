@@ -528,8 +528,6 @@ footer a:hover {
   font-size: 13px;
 }
 
-
-
 .motion-ready .reveal-item {
   opacity: 0;
   transform: translateY(18px);
@@ -540,14 +538,6 @@ footer a:hover {
   opacity: 1;
   transform: translateY(0);
 }
-
-
-
-
-
-
-
-
 
 /* Scroll halus dan galeri Beranda (produk & mesin tampil semua, tanpa tombol geser) */
 html {
