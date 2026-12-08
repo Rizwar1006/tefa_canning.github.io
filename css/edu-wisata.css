@@ -187,3 +187,9 @@
 .visit-summary .btn {
   margin: 4px 0 12px;
 }
+
+.calendar-warning {
+  margin-top: 8px;
+  color: #b42318;
+  font-size: 13px;
+}

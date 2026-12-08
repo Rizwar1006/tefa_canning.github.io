@@ -139,9 +139,19 @@ const eduFields=document.getElementById('edu-fields');
 const partnershipFields=document.getElementById('partnership-fields');
 const otherFields=document.getElementById('other-fields');
 const form=document.getElementById('request-form');
+const eduFormLink=document.getElementById('edu-form-link');
 const today=new Date();
 today.setHours(0,0,0,0);
 let calendarMonth=new Date(today.getFullYear(),today.getMonth(),1);
+
+const calendarWarning=document.getElementById('calendar-warning');
+
+if(eduFormLink) eduFormLink.addEventListener('click',event=>{
+  if(!selectedVisitDate){
+    event.preventDefault();
+    if(calendarWarning) calendarWarning.hidden=false;
+  } else if (calendarWarning) calendarWarning.hidden=true;
+});
 
 function toDateValue(date){
   return `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`;
